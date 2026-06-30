@@ -1,0 +1,6 @@
+{
+  "name": "ChronoMind",
+  "description": "An intelligent autonomous task prioritization agent to help you plan, schedule, and overcome procrastination.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
